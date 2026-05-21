@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Limbang Smart Guide</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER APLIKASI -->
+    <header class="app-header">
+        <h2>Smart Limbang</h2>
+        <span class="status-badge">PWA Demo</span>
+    </header>
+
+    <!-- HALAMAN 1: AI CHATBOX -->
+    <main id="page-chat" class="app-page active">
+        <div class="chat-box" id="chatBox">
+            <div class="ai-msg">
+                <b>AI Limbang:</b> Aw biskita! Kamek AI Pakar Limbang. Ada apa yang kamek boleh bantu pasal tempat menarik atau kedai di Limbang hari tok? 😊
+            </div>
+        </div>
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Tanya pasal Limbang... (cth: mee kolok)">
+            <button onclick="hantarMesej()">Hantar</button>
+        </div>
+    </main>
+
+    <!-- HALAMAN 2: MARKETPLACE -->
+    <main id="page-market" class="app-page">
+        <div class="market-container">
+            <h3 class="section-title">Pasar Digital Limbang</h3>
+            <div class="product-grid" id="productGrid">
+                
+                <!-- CONTOH KAD PRODUK 1 (DUMMY DATA UNTUK DEMO) -->
+                <div class="product-card">
+                    <div class="badge-premium">Premium</div>
+                    <div class="product-img-placeholder">🐟</div>
+                    <div class="product-info">
+                        <h4>Buah Kasam Terubok Segar</h4>
+                        <p class="price">RM 25.00</p>
+                        <p class="seller">📍 Kedai Makcik Aminah</p>
+                        <a href="https://wa.me/60123456789" target="_blank" class="btn-whatsapp">Hubungi Penjual</a>
+                    </div>
+                </div>
+
+                <!-- CONTOH KAD PRODUK 2 (DUMMY DATA UNTUK DEMO) -->
+                <div class="product-card">
+                    <div class="product-img-placeholder">💈</div>
+                    <div class="product-info">
+                        <h4>Servis Gunting Rambut (Lelaki)</h4>
+                        <p class="price">RM 15.00</p>
+                        <p class="seller">📍 Bel's Cut Barbershop</p>
+                        <a href="https://wa.me/60123456789" target="_blank" class="btn-whatsapp">Booking Slot</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- NAVIGATION BAR (BAHAGIAN BAWAH) -->
+    <nav class="bottom-nav">
+        <button id="btn-tab-chat" class="nav-item active" onclick="tukarTab('chat')">
+            <span class="nav-icon">💬</span>
+            <span class="nav-label">AI Chat</span>
+        </button>
+        <button id="btn-tab-market" class="nav-item" onclick="tukarTab('market')">
+            <span class="nav-icon">🛍️</span>
+            <span class="nav-label">Pasar Lokal</span>
+        </button>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
